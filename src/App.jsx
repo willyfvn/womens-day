@@ -15,7 +15,7 @@ function App() {
         <div className="container">
           <div className="video-wrapper">
             <iframe
-              src="https://www.youtube.com/embed/sb852rvF3R0?autoplay=1&mute=1"
+              src="https://www.youtube.com/embed/sb852rvF3R0?autoplay=1&mute=0"
               allow="autoplay; encrypted-media"
               allowFullScreen
               title="Women's Day Tribute"
